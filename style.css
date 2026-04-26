@@ -1,0 +1,74 @@
+#myTable{
+    margin: 0 auto;
+    /* line-height: 2.1em; */
+    border-top: 1px solid gray;
+    border-bottom: 1px solid gray;
+    border-left: 1px solid gray;
+    border-right: 1px solid gray;
+    padding: 20px;
+    width: 90%;
+    height: 40%;
+    gap: 30px;
+    text-align: start;
+}
+.header{
+    width: 100%;
+    text-align: center;
+    background-color: rgb(224, 224, 224);
+}
+#myInput{
+    width: 87%;
+    margin-bottom: 20px;
+    margin-left: 70px;
+    height: 30%;
+    padding: 13px;
+}
+#myInput::placeholder{
+    font-size: 16px;
+}
+body {
+    font-family: Arial, sans-serif;
+}
+/* Table */
+table {
+    width: 80%;
+    margin: auto;
+    border-collapse: collapse; /* gaps remove karta hai */
+}
+
+/* Table Head */
+thead {
+    background-color: #f2f2f2;
+}
+
+/* Table Cells */
+th, td {
+    padding: 15px 30px;  /* yahan se gap control hota hai */
+    text-align: left;
+}
+
+/* Column Widths */
+th:nth-child(1),
+td:nth-child(1) {
+    width: 30%;
+}
+
+th:nth-child(2),
+td:nth-child(2) {
+    width: 30%;
+}
+
+th:nth-child(3),
+td:nth-child(3) {
+    width: 40%;
+}
+
+/* Row spacing effect */
+tr {
+    border-bottom: 1px solid #ddd;
+}
+
+/* Hover effect (optional but nice) */
+tr:hover {
+    background-color: #f9f9f9;
+}
